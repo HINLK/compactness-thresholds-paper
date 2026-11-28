@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Radial sensitivity of compactness thresholds in anisotropic uniform-density stars — Code and Scripts"
+authors:
+  - family-names: "Gu"
+    given-names: "Jiangyi"
+version: "v1.0.0"
+date-released: "2026-11-28"
+license: MIT
