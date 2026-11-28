@@ -1,0 +1,261 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\newfontfamily\authorhan{Noto Serif CJK SC}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs}
+\usepackage[margin=1in]{geometry}
+\hyphenation{uniform Uniform}
+\widowpenalty=9000
+\clubpenalty=9000
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\hypersetup{pdfauthor={Jiangyi Gu (顾姜弋)},pdftitle={Radial sensitivity of compactness thresholds in anisotropic uniform-density stars}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\DEC}{\mathrm{DEC}}
+\newcommand{\pole}{\mathrm{pole}}
+\newcommand{\dd}{\,\mathrm{d}}
+\title{\bfseries Radial sensitivity of compactness thresholds\\ in anisotropic uniform-density stars}
+\author{Jiangyi Gu ({\authorhan 顾姜弋})\\[2pt]
+  \small\href{mailto:gjy447793348@gmail.com}{\nolinkurl{gjy447793348@gmail.com}}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We calculate how a small pressure anisotropy changes the equilibrium compactness \(2M/R\) of a uniform-density sphere at fixed central pressure-to-density ratio. In this static benchmark the stress difference is prescribed directly as \(8\pi R^2(p_t-p_r)=\epsilon xQ(x)\), where \(R\) is the surface radius and \(x=(r/R)^2\). The first-order shift is an integral of \(Q\) against an explicit positive kernel with a regular limit at the central pressure pole. As the prescribed pressure ratio increases, the normalized kernel gives greater weight to the outer layers in the sense of a strict likelihood-ratio ordering. Tapering the profile from \(Q=1\) to \(Q=1-x\) retains \(7/40\) of the pressure-pole shift and \(71/210\) of the shift at saturation of the dominant energy condition. The latter threshold lies on the weakly anisotropic branch where both pressures attain their maximum at the centre. A sign-changing profile can shift the two thresholds in opposite directions. Direct integration of the equilibrium equation verifies the slopes, and the kernel recovers known threshold shifts for the Bowers--Liang and Dev--Gleiser prescriptions.
+\end{abstract}
+\noindent\textbf{Keywords}\quad relativistic stars, pressure anisotropy, compactness, dominant energy condition, Schwarzschild interior solution
+
+\section{Two compactness thresholds}
+In the uniform-density Schwarzschild interior \cite{schwarzschild}, the central pressure \(p_c\) reaches the energy density \(\rho\) at compactness \(u=2M/R=3/4\) and diverges at \(u=8/9\). The latter value is also the sharp Buchdahl limit for isotropic fluid spheres with outward nonincreasing density \cite{buchdahl}. Both thresholds can shift when the principal pressures differ. Bowers and Liang calculated the central pressure and its pole for an incompressible sphere with pressure-dependent anisotropy \cite{bl}. Beltracchi and Posada examined the dominant energy condition (DEC) and the pressure pole for that solution \cite{bp}. Dev and Gleiser obtained an explicit weak-anisotropy shift of the pole for a different stress prescription \cite{dev}.
+
+Compactness bounds for classes of anisotropic matter specify restrictions on the stresses. Guven and \'O Murchadha derived an interior bound for outward nonincreasing density and \(p_t\le p_r\) \cite{guven}. Andr\'easson obtained a sharp bound under the condition \(p_r+2p_t\le\Omega\rho\), with \(\rho,p_r\ge0\) and \(\Omega>0\) \cite{andreasson}. B\"ohmer and Harko integrated a lapse equation sourced by anisotropy to obtain compactness inequalities \cite{boehmer}. Studies of individual stellar models also illustrate how the choice of stress enters the equilibrium equations. Raghoonundun and Hobill obtained a constant-coefficient lapse equation for quadratic anisotropy in a family containing the uncharged uniform-density sphere \cite{rh}. Das et al.\ used a Finch--Skea geometry with a quasi-local prescription involving radial pressure and local compactness, and specified a rational stress profile that vanishes at the surface \cite{das}. Su\'arez-Urango et al.\ compared physical acceptability under several prescriptions at common density profiles \cite{suarez}.
+
+Here we ask how the radius at which anisotropy acts affects a given threshold. Two stress profiles may have the same leading \(r^2\) term at the centre and differ appreciably near the surface. To compare their effects, we fix each profile in fractional areal radius \(r/R\) and differentiate the threshold compactness with respect to its dimensionless amplitude. We obtain the radial weight for every prescribed central pressure-to-density ratio and compare how these weights change on approach to the pressure pole.
+\section{Uniform-density equilibrium with a prescribed stress profile}
+
+In units \(G=c=1\) let \(R\) denote the areal radius and let \(p_r,p_t\) be the radial and tangential principal pressures. With \(\Delta=p_t-p_r\), write
+\begin{equation}
+ ds^2=-w^2dt^2+\frac{dr^2}{y}+r^2d\Omega^2,\quad
+ x=\frac{r^2}{R^2},\quad y=1-ux,\quad 8\pi R^2\rho=3u .
+\end{equation}
+The last two equations follow from \(m(r)=M(r/R)^3\). At each \(u\), varying the anisotropy leaves \(M,R\) and the density fixed. We vary \(u\) along a threshold curve at fixed \(R\) and prescribe
+\begin{equation}\label{profile}
+ 8\pi R^2\Delta=\epsilon xQ(x),\qquad Q\in C^2[0,1].
+\end{equation}
+Thus equal \(Q(0)\) fixes the relative central normalization when comparing profiles at equal \(\epsilon\). The two pressures coincide at the centre. We match to Schwarzschild vacuum with \(p_r(R)=0\). The tangential pressure may have a finite jump there. The factor \(x\) enforces the lowest even power allowed for a smooth spherical stress at the centre. In local Cartesian coordinates the direction-dependent part of the spatial stress is proportional to \((p_r-p_t)n_i n_j\), where \(n_i\) is the radial unit vector. A difference of order \(r^2\) makes this tensor regular. The remaining factor \(Q\) controls where in the star the anisotropy acts. For example, \(Q=1-x\) also removes the surface stress. This prescription specifies a family of static tests. Modelling neutron-star matter or its dynamical response would require a constitutive law. The DEC result below concerns the branch near the isotropic threshold, where small perturbations preserve a central pressure maximum.
+
+Set \(z=\sqrt{1-ux}\) and \(s=\sqrt{1-u}\), so \(z=s\) at the surface and \(z=1\) at the centre. Subtracting the radial Einstein equation from the angular equation gives
+\begin{equation}
+ 8\pi\Delta w
+ =y\left(w_{rr}-\frac{w_r}{r}\right)+\frac{y_r}{2}w_r
+ +\left(\frac{y_r}{2r}+\frac{1-y}{r^2}\right)w .
+\end{equation}
+The last bracket vanishes for uniform density. The coefficient of \(w_z\) in the first two terms vanishes as well. The remaining equation and the Schwarzschild matching conditions are
+\begin{equation}\label{ode}
+ w_{zz}=\frac{\epsilon}{u^2}Q\!\left(\frac{1-z^2}{u}\right)w,\qquad
+ w(s)=s,\qquad w_z(s)=-\tfrac12.
+\end{equation}
+The surface derivative follows from the radial field equation
+\begin{equation}\label{pr}
+ 8\pi R^2 p_r=-u-2uz\,w_z/w .
+\end{equation}
+For \(\epsilon=0\), the lapse and pressure are
+\begin{equation}\label{iso}
+ w_0(z)=\tfrac12(3s-z),\qquad P_0(x)\equiv p_r/\rho=(z-s)/(3s-z).
+\end{equation}
+For \(Q=1\) one recovers the quadratic-anisotropy benchmark of Ref.~\cite{rh} by specialization to zero charge and zero density gradient, with the opposite convention for the stress difference. With \(a^2=\epsilon/u^2\) its solution is
+\begin{equation}
+ w=s\cosh[a(z-s)]-\frac{\sinh[a(z-s)]}{2a}.
+\end{equation}
+The power series gives the real trigonometric continuation for \(\epsilon<0\).
+
+\section{First variation of a compactness threshold}
+
+Let \(u_\kappa(\epsilon)\) be the local compactness curve on which \(p_c/\rho=\kappa\), for fixed \(0<\kappa<\infty\). Write \(u_\infty(\epsilon)\) for the continuation of the first central pressure pole. For each curve denote the isotropic values by
+\begin{equation}\label{base}
+ s_*=\frac{1+\kappa}{1+3\kappa},\qquad u_*=1-s_*^2 .
+\end{equation}
+At the pole these mean \(s_*=1/3,\ u_*=8/9\).
+
+\begin{theorem}\label{thm}
+For each fixed profile in Eq.~\eqref{profile} and each \(0<\kappa\leq\infty\), the local threshold is
+\begin{align}
+ u_\kappa(\epsilon)&=u_*+\epsilon S_\kappa[Q]+O(\epsilon^2),\nonumber\\
+ S_\kappa[Q]&=\frac{2s_*}{3u_*^2}\int_{s_*}^1 (3s_*-z)^2
+ Q\!\left(\frac{1-z^2}{u_*}\right)\dd z .\label{response}
+\end{align}
+For \(\kappa=1\) this curve gives the local upper compactness endpoint compatible with the DEC.
+\end{theorem}
+
+\begin{proof}
+First keep \(u\) fixed. With \(w=w_0+\epsilon w_1+O(\epsilon^2)\), integration of Eq.~\eqref{ode} gives
+\begin{equation}
+ w_1(z)=\frac{1}{2u^2}\int_s^z(z-t)(3s-t)
+ Q\!\left(\frac{1-t^2}{u}\right)\dd t.
+\end{equation}
+The surface data for \(w_1,w_{1,z}\) both vanish. For finite \(\kappa\) put \(b=(1+3\kappa)/2\). By Eq.~\eqref{pr} the threshold is the zero of \(F=w_z(1)+bw(1)\). On the seed curve \(b(3s_*-1)=1\) and \(F_u=-3b/(4s_*)\). Differentiating with respect to \(\epsilon\) gives an integrand proportional to \([1+b(1-t)](3s_*-t)=b(3s_*-t)^2\). The simple-root formula \(u_\kappa'(0)=-F_\epsilon/F_u\) now yields Eq.~\eqref{response}. Smooth parameter dependence follows directly from Eq.~\eqref{ode}, for instance by rescaling its integration interval to \([0,1]\).
+
+At the pole impose \(F=w(1)=0\). Here \(F_u=-3/(4s_*)\), \(3s_*=1\), and the integrand of \(w_1(1)\) contains \((1-t)^2\). This gives Eq.~\eqref{response} directly. Appendix~\ref{app:pole} establishes that the continued root is reached from the regular side with no earlier interior zero.
+
+For the DEC one needs \(-1\le p_i/\rho\le 1\) for \emph{both} principal pressures throughout the star. Around \(u=3/4\) the isotropic lapse is bounded away from zero and
+\begin{equation}
+ \frac{dP_0}{dx}=-\frac{us}{z(3s-z)^2}<0 .
+\end{equation}
+This derivative is uniformly bounded away from zero on the closed radial interval. For fixed \(Q\) both pressure profiles remain close in \(C^1[0,1]\) to \(P_0\) for small \(|\epsilon|\). Both therefore attain their maxima at \(x=0\). Their lower bounds have a strict margin by continuity from \(P_0\ge0\). Finally \(P_0(0)=(1-s)/(3s-1)\) increases strictly with \(u\), so the centre reaches the DEC upper limit as compactness increases through \(u_1(\epsilon)\). The statement concerns the branch near \(3/4\). At fixed nonzero \(\epsilon\), \(\Delta/\rho=\epsilon xQ/(3u)\) introduces a separate scale at small \(u\).
+\end{proof}
+
+\section{Which layers contribute to the shift?}
+
+For a nonnegative \(Q\) that is positive on some interval, Eq.~\eqref{response} gives a positive slope for every threshold. To compare the \emph{shape} dependence at different thresholds, divide each slope by the slope for \(Q=1\). In the integration variable \(x\), this normalized response is
+\begin{equation}\label{density}
+ \frac{S_\kappa[Q]}{S_\kappa[1]}=\int_0^1 k_s(x)Q(x)\dd x,\qquad
+ k_s(x)=\frac{(3s-z)^2}{N_sz},\qquad
+ N_s=\frac{2[(2s)^3-(3s-1)^3]}{3(1-s^2)} ,
+\end{equation}
+where \(s=s_*\), \(z=\sqrt{1-(1-s^2)x}\). These weights describe the response to the coefficient \(Q(x)\) in Eq.~\eqref{profile}. The factor \(x\) in the specified stress is part of their definition.
+
+\begin{theorem}\label{order}
+For any nonincreasing \(Q\) and \(0<\kappa_1<\kappa_2\le\infty\),
+\begin{equation}
+ \frac{S_{\kappa_2}[Q]}{S_{\kappa_2}[1]}
+ \ \le\ \frac{S_{\kappa_1}[Q]}{S_{\kappa_1}[1]} .
+\end{equation}
+Equality holds only for a constant profile. For a nondecreasing profile the inequality reverses.
+\end{theorem}
+Thus an outward taper retains a smaller fraction of the response at a higher central pressure. The comparison holds at the same \(r/R\) for both stars and is independent of a uniform rescaling of the amplitude at either threshold. Appendix~\ref{app:ordering} proves the result by the covariance form of Chebyshev's integral inequality.
+
+\begin{figure}[htbp]
+ \centering\includegraphics[width=.92\linewidth]{response-kernels.pdf}
+ \caption{Normalized radial weights in Eq.~\eqref{density} for the DEC threshold and the pressure pole, with their cumulative integrals \(F_s(x)=\int_0^x k_s(t)\dd t\). At the pole \(3s=1\), and the weight vanishes as \(x^2\) at the centre. The DEC weight is finite and positive there.}
+ \label{fig:kernels}
+\end{figure}
+
+\subsection{A continuous family of outward tapers}
+For \(Q_\lambda(x)=\exp(-\lambda x)\), the leading central coefficient is the same for all \(\lambda\ge0\). Write \(\mathcal R_s(\lambda)=S_\kappa[Q_\lambda]/S_\kappa[1]\), \(a=\lambda/u\), and \(J=[(2s)^3-(3s-1)^3]/3\). Equation~\eqref{response} gives the one-dimensional transform and its closed form for \(a>0\),
+\begin{align}
+ \mathcal R_s(\lambda)
+ &=\frac{e^{-a}}{J}\int_s^1(3s-z)^2e^{az^2}\dd z
+ =\frac{e^{-a}}{J}\bigl[G_a(1)-G_a(s)\bigr],\\
+ G_a(z)&=\left(9s^2-\frac1{2a}\right)
+ \frac{\sqrt{\pi}}{2\sqrt a}\operatorname{erfi}(\sqrt a\,z)
+ +\frac{z-6s}{2a}\,e^{az^2}.
+\end{align}
+Here \(\operatorname{erfi}(v)=2\int_0^v e^{t^2}\dd t/\sqrt\pi\) and \(\mathcal R_s(0)=1\) by continuity. For three successive thresholds \(\kappa=1/3,1,\infty\), the retained fractions are respectively \(0.583155,\ 0.535406,\ 0.444540\) at \(\lambda=1\) and \(0.369750,\ 0.310765,\ 0.204249\) at \(\lambda=2\).
+
+\section{Profile dependence and checks against exact solutions}
+
+Table~\ref{tab:profiles} gives the signed derivatives for three profiles with \(Q(0)=1\). The taper \(Q=1-x\) preserves \(7/40\) of the reference response at the pole and \(71/210\) at DEC saturation. The third profile changes the sign of \(\Delta\) at \(r/R=\sqrt{3}/2\). Its outer region with negative stress difference is sufficient to reverse the pole shift while leaving the DEC shift positive. At positive \(\epsilon\) this example has tangential tension at the surface. The sign reversal also occurs for \(Q=(1-x)(1-2x)\), which has zero surface stress. Direct integration of Eq.~\eqref{response} gives \(S_\infty=-17/10080\) and \(S_1=137/25515\) in this case. Both pressures decrease to zero at the surface near the DEC threshold. For all three the thresholds give \(M_\kappa(R)=Ru_\kappa(\epsilon)/2\) at fixed dimensionless amplitude and shape.
+
+\begin{table}[htbp]\centering
+\caption{Threshold derivatives. \(D_h=[u(h)-u(-h)]/(2h)\) uses \(h=10^{-3}\) and 512 radial intervals. The error is \(|D_h-S|\) before rounding the displayed derivative.}
+\label{tab:profiles}
+\begin{tabular}{llrrr}\toprule
+Threshold & \(Q(x)\) & Exact \(S\) & \(D_h\) & Absolute error \\ \midrule
+Pole & \(1\) & \(1/36\) & 0.027777778 & \(4.3\times10^{-10}\)\\
+& \(1-x\) & \(7/1440\) & 0.004861111 & \(7.2\times10^{-12}\)\\
+& \(1-4x/3\) & \(-1/360\) & \(-0.002777778\) & \(2.2\times10^{-12}\)\\
+\addlinespace
+DEC & \(1\) & \(14/81\) & 0.172839586 & \(8.0\times10^{-8}\)\\
+& \(1-x\) & \(71/1215\) & 0.058436220 & \(5.8\times10^{-9}\)\\
+& \(1-4x/3\) & \(74/3645\) & 0.020301784 & \(8.8\times10^{-10}\)\\
+\bottomrule\end{tabular}
+\end{table}
+
+\paragraph{Direct equilibrium integration.}
+The anisotropic Tolman--Oppenheimer--Volkoff equation \cite{bl},
+\(p'_r=-(\rho+p_r)(m+4\pi r^3p_r)/[r(r-2m)]+2\Delta/r\),
+provides a check independent of the lapse integration. Writing \(V=\rho/(\rho+p_r)\) gives the regular initial-value problem
+\begin{equation}
+ V_x=\frac{u(3-2V)}{4(1-ux)}-\frac{\epsilon Q(x)V^2}{3u},
+ \qquad V(1)=1 .
+\end{equation}
+Linearizing this equation also recovers the analytic kernel. The isotropic solution is \(V_0=(3s-z)/(2s)\). Setting \(H=\partial_\epsilon V|_0\) at fixed \(u\) gives
+\[
+ (H/z)_x=-\frac{Q V_0^2}{3uz},\qquad H(1)=0,\qquad
+ \partial_u V_0(0)=-\frac1{4s^3}.
+\]
+At a threshold \(V(0)=1/(1+\kappa)\) (zero at the pole), the quotient \(-H(0)/\partial_uV_0(0)\) reproduces Eq.~\eqref{response}.
+
+We used fourth-order Runge--Kutta integration inward and bisection in \(u\) to impose \(V(0)=0\) or \(1/2\). Table~\ref{tab:profiles} uses 512 equal intervals in \(x\) and \(\epsilon=\pm10^{-3}\). On both sides of the DEC crossing it checks the absolute values of both pressures throughout the grid. The largest absolute error among the six slopes at the finest setting was \(8.0\times10^{-8}\). A separate calculation uses a power series in \(z-s\) and 70-digit arithmetic. It checks both endpoints and the intermediate ratios \(\kappa=2,1000\) against numerical quadrature of Eq.~\eqref{response}.
+
+Table~\ref{tab:convergence} isolates the two sources of numerical error. At fixed \(h=10^{-3}\) we compare the TOV roots and slopes with lapse-series results at exactly the same amplitudes. Grid refinement gives fourth-order convergence of the compactness. At fixed radial resolution, halving \(h\) gives first-order convergence of the one-sided slopes \(D_\pm=[u(\pm h)-u(0)]/(\pm h)\) and second-order convergence of their mean. For \(Q=1\) at DEC saturation the changes are \(-1.72949854\times10^{-4}\) and \(+1.72729318\times10^{-4}\) at \(-10^{-3}\) and \(+10^{-3}\), respectively.
+\input{convergence-table}
+
+\paragraph{Range of the linear approximation.}
+Figure~\ref{fig:finite} follows both thresholds across 41 equally spaced amplitudes from \(-0.05\) to \(0.05\). For \(Q=1\) the actual DEC endpoints are \(0.74107192\) and \(0.75837586\) at the two ends of the interval. The signed remainders \(u(\epsilon)-u_*-\epsilon S\) are \(-2.8610\times10^{-4}\) and \(-2.6611\times10^{-4}\) respectively, or \(3.31\%\) and \(3.08\%\) in magnitude relative to the predicted \emph{shift} \(|\epsilon S|\). For the same profile the pole remainders are \(-1.1340\times10^{-5}\) and \(-1.1230\times10^{-5}\). The largest absolute deviation among all 246 sampled roots occurs at the negative-amplitude DEC endpoint for \(Q=1\). At every sampled DEC root the centre saturates and both principal pressures obey the DEC at all 1024 off-centre radial grid points. This gives a finite-amplitude check for the profiles and normalization in Table~\ref{tab:profiles}. The perturbative theorem supplies no common error tolerance over unrestricted \(Q\).
+
+\begin{figure}[!t]
+\centering\includegraphics[width=.95\linewidth]{finite-response.pdf}
+\caption{Compactness shifts from the full equilibrium solution (top) and their signed departures from the linear predictions (bottom). Columns identify the threshold and line styles identify the imposed stress. Lines join 41 sampled roots per curve. The vertical scales are \(10^3\) times the shift and \(10^5\) times the remainder, respectively.}
+\label{fig:finite}
+\end{figure}
+
+\paragraph{Comparison with a pressure-dependent exact solution.}
+In the convention of Eqs.~(66)--(69) of Beltracchi and Posada \cite{bp}, the Bowers--Liang law reads
+\begin{equation}
+ \Delta=\frac{\sigma r^2(\rho+p_r)(\rho+3p_r)}{z^2},
+ \qquad \eta=\frac{3\sigma}{2\pi}.
+\end{equation}
+To first order in \(\eta\) the explicit factor \(\sigma\) permits evaluation of the pressure on the isotropic background. At \(u_*=3/4\) this gives
+\begin{equation}
+ 8\pi R^2\Delta=\eta x Q_{\rm BL}(x)+O(\eta^2),\qquad
+ Q_{\rm BL}(x)=\frac{3u_*^2}{2z(3/2-z)^2}.
+\end{equation}
+Substitution into Eq.~\eqref{response} gives \(du_{\DEC}/d\eta=\int_{1/2}^1\dd z/(2z)=(\log 2)/2\). This is the derivative of the exact central DEC branch \(u_{\DEC}=1-2^{-2/(1-\eta)}\) at \(\eta=0\) in their Eq.~(82). The expansion uses a finite seed pressure. At the isotropic pressure pole the effective Bowers--Liang profile is singular at the centre and lies outside the regularity hypothesis of Theorem~\ref{thm}.
+
+\paragraph{A published pressure-pole slope.}
+Case I.1 of Dev and Gleiser \cite{dev} takes \(\Delta=C\rho^2r^2/z^2\). With their amplitude \(k=C/(2\pi)\), this has the form of Eq.~\eqref{profile} with \(\epsilon=k\) and \(Q_u=9u^2/(4z^2)\). Along a threshold curve the \(u\)-dependence of \(Q_u\) contributes only at second order, since its prefactor is \(k\). At the isotropic pole the kernel gives
+\[
+ \left.\frac{du_{\pole}}{dk}\right|_0
+ =\frac12\int_{1/3}^1\frac{(1-z)^2}{z^2}\dd z
+ =\frac43-\log 3 ,
+\]
+in agreement with their explicit expansion in Eq.~(26).
+
+\section{Discussion}
+The squared isotropic lapse in Eq.~\eqref{response} explains the different sensitivities of the two thresholds. At the pressure pole the lapse vanishes at the centre, suppressing the contribution of the inner layers. At finite central pressure the kernel retains a nonzero central weight. Consequently, an outward taper reduces the pole shift by a larger fraction than it reduces the shift at DEC saturation. A change of sign in the outer layers can even reverse the direction of the pole shift while the DEC endpoint continues to increase.
+
+The DEC result applies locally in anisotropy amplitude for each fixed radial profile. Its extension to larger amplitudes depends on where the radial and tangential pressures first saturate the energy condition. Uniform density fixes the equilibrium mass profile. Testing radial-mode stability also requires a constitutive law for perturbations of both pressures, as in the quasi-local model for which Horvat, Iliji\'c and Marunovi\'c computed radial eigenfrequencies \cite{horvat}. A causal neutron-star mass sequence likewise requires a model of the matter. The present kernels give a static reference for calculations that allow the density and anisotropy profiles to vary separately.
+\appendix
+\section{The first lapse zero on the regular branch}\label{app:pole}
+To control the moving endpoint write \(h=1-s,\ t=(z-s)/h,\ U(t)=w(s+ht)\). On \(0\le t\le1\) Eq.~\eqref{ode} is equivalent to
+\begin{equation}
+ U(t)=s-\frac{ht}{2}+
+ \frac{\epsilon}{(1+s)^2}\int_0^t(t-v)Q\!\left(\frac{(1-v)(1+s+hv)}{1+s}\right)U(v)\dd v.
+\end{equation}
+For \(|\epsilon|\|Q\|_\infty<1\), the integral operator has sup norm at most \(|\epsilon|\|Q\|_\infty/2\). It follows that \(U-U_0=O(\epsilon)\) and \(U_t+h/2=O(\epsilon)\) uniformly, with \(U_0=s-ht/2\). In a fixed compact neighborhood of \(u=8/9\), \(h\) is bounded away from zero, and hence \(w_z=-1/2+O(\epsilon)\) on the whole interval, including the centre. The lapse therefore attains its minimum at the centre. At \((u,\epsilon)=(8/9,0)\), \(\partial_u U(1)=-3/(4s)<0\). The implicit function theorem and continuity preserve this sign near the root, so the central lapse is positive immediately below \(u_\infty(\epsilon)\) and vanishes at the root. On \(0<u\le8/9-\delta\) the isotropic minimum has a positive lower bound for any fixed \(0<\delta<8/9\). The uniform sup-norm estimate excludes a lapse zero on this earlier interval for sufficiently small \(|\epsilon|\). Finally the numerator \(z w_z\) in Eq.~\eqref{pr} stays nonzero as the central lapse tends to zero.
+
+\section{Strict radial ordering of the normalized kernels}\label{app:ordering}
+Fix \(0<\kappa_1<\kappa_2\le\infty\). Their isotropic surface lapse values satisfy \(s_2<s_1\). For \(0<x<1\),
+\begin{equation}
+ \partial_x\log k_s(x)=\frac{1-s^2}{z(3s-z)}+\frac{1-s^2}{2z^2}.
+\end{equation}
+As \(s\) increases, the numerator decreases and both denominators increase, since \(\partial_s z=sx/z\) and \(\partial_s(3s-z)=3-sx/z\ge2\). Thus \(L(x)=k_{s_2}(x)/k_{s_1}(x)\) is strictly increasing. For the probability measure \(\dd\mu=k_{s_1}(x)\dd x\), \(\int L\dd\mu=1\). The difference between the normalized responses at the two thresholds is
+\begin{align}
+ \int Q(L-1)\dd\mu
+ &=\operatorname{Cov}_\mu(Q,L)\nonumber\\
+ &=\tfrac12\int_0^1\!\!\int_0^1
+ [Q(x)-Q(y)][L(x)-L(y)]\dd\mu(x)\dd\mu(y).
+\end{align}
+The integrand is nonpositive for nonincreasing \(Q\). If \(Q\) is continuous and nonconstant, it is strictly negative on a rectangle of positive \(\mu\otimes\mu\) measure. This proves Theorem~\ref{order}, including its equality case. Replacing \(Q\) by \(-Q\) gives the increasing case. The density ratio is evaluated in the open interval, which also covers the vanishing of \(k_{1/3}\) at \(x=0\).
+
+\section*{Statements and Declarations}
+\paragraph{Data and code availability.} All numerical inputs are given in the text. The accompanying Python scripts reproduce Tables~\ref{tab:profiles} and~\ref{tab:convergence}, the high-precision series checks and Figs.~\ref{fig:kernels} and~\ref{fig:finite}.
+\paragraph{Use of artificial intelligence.} OpenAI Codex was used to derive and check the analytic results, locate and compare references, draft and revise the text, and write and execute the numerical and plotting code. Figures~\ref{fig:kernels} and~\ref{fig:finite} were plotted from the analytic kernels and the numerical equilibrium solutions, respectively.
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{schwarzschild} K. Schwarzschild, \"Uber das Gravitationsfeld einer Kugel aus inkompressibler Fl\"ussigkeit nach der Einsteinschen Theorie, Sitzungsber. Preuss. Akad. Wiss. Berlin, 424--434 (1916). \href{https://arxiv.org/abs/physics/9912033}{English translation by S. Antoci}.
+\bibitem{buchdahl} H. A. Buchdahl, General relativistic fluid spheres, \href{https://doi.org/10.1103/PhysRev.116.1027}{Phys. Rev. \textbf{116}, 1027--1034 (1959)}.
+\bibitem{bl} R. L. Bowers and E. P. T. Liang, Anisotropic spheres in general relativity, \href{https://doi.org/10.1086/152760}{Astrophys. J. \textbf{188}, 657--665 (1974)}.
+\bibitem{bp} P. Beltracchi and C. Posada, Slowly rotating anisotropic relativistic stars, \href{https://doi.org/10.1103/PhysRevD.110.024052}{Phys. Rev. D \textbf{110}, 024052 (2024)}, Sec.~III.
+\bibitem{dev} K. Dev and M. Gleiser, Anisotropic stars: exact solutions, \href{https://doi.org/10.1023/A:1020707906543}{Gen. Relativ. Gravit. \textbf{34}, 1793--1818 (2002)}, Case I.1, Eqs.~(19)--(26).
+\bibitem{andreasson} H. Andr\'easson, Sharp bounds on \(2m/r\) of general spherically symmetric static objects, \href{https://doi.org/10.1016/j.jde.2008.05.010}{J. Differential Equations \textbf{245}, 2243--2266 (2008)}.
+\bibitem{guven} J. Guven and N. \'O Murchadha, Bounds on \(2m/R\) for static spherical objects, \href{https://doi.org/10.1103/PhysRevD.60.084020}{Phys. Rev. D \textbf{60}, 084020 (1999)}, Secs.~IV--V.
+\bibitem{suarez} D. Su\'arez-Urango, L. M. Becerra, J. Ospino and L. A. N\'u\~nez, The physical acceptability conditions and the strategies to obtain anisotropic compact objects, \href{https://doi.org/10.1140/epjc/s10052-023-12175-6}{Eur. Phys. J. C \textbf{83}, 1018 (2023)}.
+\bibitem{boehmer} C. G. B\"ohmer and T. Harko, Bounds on the basic physical parameters for anisotropic compact general relativistic objects, \href{https://doi.org/10.1088/0264-9381/23/22/023}{Class. Quantum Grav. \textbf{23}, 6479--6491 (2006)}, Eqs.~(9), (12)--(15).
+\bibitem{rh} A. M. Raghoonundun and D. W. Hobill, Self-gravitating charged fluid spheres with anisotropic pressures, \href{https://arxiv.org/abs/1603.03373}{arXiv:1603.03373 (2016)}, Eqs.~(17)--(20) and Sec.~3.
+\bibitem{das} S. Das, B. C. Paul, I. H. Sardar and S. K. Pal, Compact stellar models with quasi-local anisotropy, \href{https://doi.org/10.1140/epjc/s10052-025-13946-z}{Eur. Phys. J. C \textbf{85}, 275 (2025)}, Eqs.~(8)--(11).
+\bibitem{horvat} D. Horvat, S. Iliji\'c and A. Marunovi\'c, Radial pulsations and stability of anisotropic stars with a quasi-local equation of state, \href{https://doi.org/10.1088/0264-9381/28/2/025009}{Class. Quantum Grav. \textbf{28}, 025009 (2011)}.
+\end{thebibliography}
+\end{document}

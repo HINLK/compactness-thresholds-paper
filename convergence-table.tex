@@ -1,0 +1,18 @@
+\begin{table}[htbp]\centering\small
+\caption{Independent refinements of the radial grid and amplitude step. In the upper panel, $E_u$ is the maximum absolute root error across both signs and all six profile--threshold pairs, and $E_D$ compares centred differences to the series values at the same $h$. The lower panel gives the backward, forward and centred slopes for $Q=1$ at DEC saturation. There $E_c=|D_c-14/81|$. Orders are base-two logarithms of successive error ratios.}
+\label{tab:convergence}
+\begin{tabular}{rrrrr}\toprule
+\multicolumn{5}{c}{Radial grid refinement, fixed $h=10^{-3}$}\\
+$N$ & $E_u$ & Order & $E_D$ & Order \\ \midrule
+128 & $3.27\times 10^{-9}$ & -- & $4.17\times 10^{-9}$ & -- \\
+256 & $2.06\times 10^{-10}$ & 3.99 & $2.63\times 10^{-10}$ & 3.98 \\
+512 & $1.29\times 10^{-11}$ & 3.99 & $1.56\times 10^{-11}$ & 4.08 \\
+\bottomrule\end{tabular}\par\medskip
+\begin{tabular}{rrrrrr}\toprule
+\multicolumn{6}{c}{Amplitude refinement, fixed $N=1024$}\\
+$h$ & $D_-$ & $D_+$ & $D_c$ & $E_c$ & Order \\ \midrule
+0.004 & 0.17328186 & 0.17239971 & 0.17284078 & $1.28\times 10^{-6}$ & -- \\
+0.002 & 0.17306036 & 0.17261929 & 0.17283983 & $3.19\times 10^{-7}$ & 2.00 \\
+0.001 & 0.17294985 & 0.17272932 & 0.17283959 & $7.98\times 10^{-8}$ & 2.00 \\
+\bottomrule\end{tabular}
+\end{table}
