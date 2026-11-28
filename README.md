@@ -70,7 +70,7 @@ If you use this code, please cite the archived software record:
 
 Jiangyi Gu, *Radial sensitivity of compactness thresholds in anisotropic
 uniform-density stars — Code and Scripts*, Zenodo,
-https://doi.org/10.5281/zenodo.XXXXXXX (2026).
+https://doi.org/10.5281/zenodo.24626449
 
 The DOI placeholder will be replaced by the Zenodo DOI after publication.
 Citation metadata is also provided in `CITATION.cff`.
